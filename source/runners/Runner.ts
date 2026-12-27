@@ -107,7 +107,7 @@ export default class Runner {
 				format: "esm",
 				plugins,
 				sourcemap: "inline",
-				sourceRoot: process.cwd(),
+				sourceRoot: path.join(process.cwd(), path.sep),
 				tsconfig: this.tsConfigFile,
 				external: this.makeAllPackagesExternal
 					? [
